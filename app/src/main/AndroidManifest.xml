@@ -97,5 +97,9 @@
                 <action android:name="android.service.notification.NotificationListenerService" />
             </intent-filter>
         </service>
+        <provider
+    android:name="io.github.abhishekkaisar.glassos.HomeMusic"
+    android:authorities="io.github.abhishekkaisar.glassos.homemusic"
+    android:exported="false" />
     </application>
 </manifest>
